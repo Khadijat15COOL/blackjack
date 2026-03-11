@@ -1,0 +1,31 @@
+<html>
+<body>
+    <h1>enterted: </h1>
+    <h2 id="count">0</h2>
+        <button id="incre-btn" style="padding: 25px; color: blueviolet;" onclick="increment()">increment</button>
+        <button id="save-btn" style="padding: 25px; color: blueviolet;" onclick="save()">save</button>
+        <span id="save"></span>
+        <script>
+        const countEl = document.querySelector("#count")
+        const saveEl = document.querySelector("#save")
+        let count = 0
+
+        const increment = () =>{
+            count++
+            countEl.innerHTML=count
+        }
+
+        const save = ()=>{
+             saveEl.textContent += count + "  -"
+             countEl.textContent=0
+count=0
+        }
+
+        const fir = "me"
+        const sec = "me"
+        console.log(fir+" "+sec)
+
+        
+        </script>
+</body>
+</html>
